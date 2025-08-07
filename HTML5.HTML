@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head><center><h1>REGISTRATION FORM</h1></center>
+    <title>HTML Form Example</title>
+    <style>
+        form {
+            width: 50%;
+            margin: 40px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        label {
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        input[type="text"], input[type="password"], input[type="email"], input[type="number"], input[type="date"], input[type="search"], input[type="url"], input[type="week"], input[type="month"], input[type="time"] {
+            width: 100%;
+            height: 40px;
+            margin-bottom: 20px;
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+
+        input[type="checkbox"], input[type="radio"] {
+            margin-bottom: 20px;
+        }
+
+        input[type="file"] {
+            margin-bottom: 20px;
+        }
+
+        button[type="submit"], button[type="reset"] {
+            width: 100px;
+            height: 40px;
+            margin-bottom: 20px;
+            background-color: #4c90af;
+            color: #ffffff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button[type="submit"]:hover, button[type="reset"]:hover {
+            background-color: #3e7d8e;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <label for="text">Enter your name</label>
+        <input type="text" id="name"placesholder="Enter your name".....><br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password"><br><br>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="number">Number:</label>
+        <input type="number" id="number" name="number"><br><br>
+
+        <label for="date">Date:</label>
+        <input type="date" id="date" name="date"><br><br>
+
+        <label for="checkbox">SKILLS:</label> 
+        <input type="checkbox" id="checkbox" name="checkbox"> JAVA 
+        <input type="checkbox" id="checkbox2" name="checkbox2"> PYTHON <br><br>
+
+        <label for="radio">GENDER:</label>
+        <input type="radio" id="radio" name="radio" value="option1"> MALE 
+        <input type="radio" id="radio2" name="radio" value="option2"> FEMALE
+        <input type="radio" id="radio" name="radio" value="option1"> OTHER <br><br>
+
+        <label for="file">File:</label>
+        <input type="file" id="file" name="file"><br><br>
+
+        <label for="image">Image:</label>
+        <input type="file" id="image" name="image" accept="image/*"><br><br>
+
+        <label for="range">Range:</label>
+        <input type="range" id="range" name="range" min="0" max="100"><br><br>
+
+        <label for="color">Color:</label>
+        <input type="color" id="color" name="color"><br><br>
+
+        <label for="search">Search:</label>
+        <input type="search" id="search" name="search"><br><br>
+
+        <label for="url">Url:</label>
+        <input type="url" id="url" name="url"><br><br>
+
+        <label for="week">Week:</label>
+        <input type="week" id="week" name="week"><br><br>
+
+        <label for="month">Month:</label>
+        <input type="month" id="month" name="month"><br><br>
+
+        <label for="time">Time:</label>
+        <input type="time" id="time" name="time"><br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+        <input type="hidden" id="hidden" name="hidden" value="hidden value">
+    </form>
+</body>
+</html>
